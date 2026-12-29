@@ -1,112 +1,52 @@
-<p align="center">
-  <img src="https://i.imgur.com/7pD0BY5.png" alt="Banner Kalleby Evangelho" width="100%">
-</p>
+# Kalleby Evangelho Mota
 
-<h1 align="center">
-  <a href="#">
-    <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=900&size=30&duration=2500&pause=1000&color=00FFFF&center=true&vCenter=true&width=500&height=60&lines=Kalleby+Evangelho;Biomedical+Innovator;Fullstack+Developer;Founder+%40Biomove;Tecnologia+com+Prop%C3%B3sito;Inova%C3%A7%C3%A3o+com+Empatia" alt="Typing SVG" />
-  </a>
-</h1>
+Founder & CEO of [Oryum Tech](https://www.oryumtech.com.br) (founded 2023, Brazil) and
+Biomedical Engineering student at Universidade Franciscana (UFN), in Santa Maria, RS.
+I build digital health and assistive technology, and I am opening that work up:
+contributing to the open-source projects my products depend on, pt-BR first.
 
-<p align="center">
-  <i>🌟 Tecnologia com Propósito. Inovação com Empatia. 🌟</i>
-</p>
+## What I build
 
----
+- **[AtendeBem](https://atendebem.io)** — digital health platform for clinics and
+  practitioners in Brazil, plus **Meu Prontuário**, a patient-owned health record app.
+- **Vortex** — business management / ERP platform for Brazilian small businesses.
+- **BioMove** — assistive technology I founded, focused on myoelectric prostheses.
+  My research area is EMG signal processing and machine learning for prosthetic control.
 
-<div align="center">
+## Open source — in progress
 
-[![Website](https://img.shields.io/badge/Website-kallebyevangelho.com.br-blue?style=flat-square&logo=google-chrome)](https://www.kallebyevangelho.com.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kalleby%20Evangelho-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/kalleby-evangelho/)
-[![Instagram](https://img.shields.io/badge/Instagram-@kallebyevangelho-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/kallebyevangelho/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--9156--0701-brightgreen?style=flat-square&logo=orcid)](https://orcid.org/0009-0005-9156-0701)
+Open pull requests currently under review (not merged yet):
 
-</div>
+- [ESLint](https://github.com/eslint/eslint/pull/21784) ·
+  [Supabase](https://github.com/supabase/supabase/pull/56077) ·
+  [axe-core](https://github.com/dequelabs/axe-core/pull/5661) (pt_BR locale) ·
+  [React docs pt-BR](https://github.com/reactjs/pt-br.react.dev/pull/1312) ·
+  [roadmap.sh](https://github.com/nilbuild/developer-roadmap/pull/10787) ·
+  [CopilotKit](https://github.com/CopilotKit/CopilotKit/pull/8998) ·
+  [996.ICU](https://github.com/996icu/996.ICU/pull/26176)
+- [WFDB (MIT-LCP)](https://github.com/MIT-LCP/wfdb-python/pull/1115) — approved by a maintainer, awaiting merge (not merged yet).
+- Proposal: [pt-BR locale + Brazilian prescription example (FHIR BR Core) for Medplum](https://github.com/medplum/medplum/issues/12030) —
+  FHIR BR Core, RNDS, ICP-Brasil and SNCR, as documentation/example, not a compliance claim.
+- [Cboard](https://github.com/cboard-org/cboard) pt-BR localization on Crowdin:
+  207 corrections submitted, pending review.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FFFF&height=100&section=header"/>
-</p>
+Translation work follows one rule: translation for the democratization of access for Brazilians.
 
-## 🚀 Sobre Mim
+## Selected public work
 
-- 🎓 Estudante de Engenharia Biomédica na UFN.
-- 🦾 Fundador da **Biomove**.
-- 💻 Desenvolvedor Fullstack e Maker de Hardware.
-- 🤖 Entusiasta de IA aplicada à saúde, educação e acessibilidade.
-- 🌍 Defensor da educação como motor de transformação social.
+- [toolnurse](https://github.com/KallebyX/toolnurse) — primary-care nursing support (child health, ESF protocols).
+- [aproxima](https://github.com/KallebyX/aproxima) — accessible pregnancy booklet for visually impaired readers.
+- [Ebook_Web](https://github.com/KallebyX/Ebook_Web) — accessible health e-books for palliative-care families.
+- [startup-graveyard-brasil](https://github.com/KallebyX/startup-graveyard-brasil) — open archive of shut-down Brazilian startups, with sources.
 
----
+## Em português
 
-## 🛠️ Tecnologias e Ferramentas
+Fundador e CEO da Oryum Tech e estudante de Engenharia Biomédica na UFN (Santa Maria, RS).
+Construo saúde digital (AtendeBem, Meu Prontuário), gestão para PMEs (Vortex) e tecnologia
+assistiva (BioMove; pesquisa em EMG e próteses mioelétricas). Nas contribuições acima, o
+foco é abrir esse trabalho: acessibilidade, saúde/FHIR brasileiro e tradução pt-BR para
+democratizar o acesso de brasileiros a projetos globais.
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
-
----
-
-## 🎯 Principais Iniciativas e Projetos
-
-- **Biomove**: Startup focada em próteses mioelétricas e tecnologias assistivas.
-- **ToolNurse**: Plataforma de apoio à consulta pediátrica.
-- **Ludoway**: Cadeira de rodas interativa e gamificada.
-- **Projeto VitaPel**: Sistema digital para fortalecimento da musculatura pélvica.
-- **BioECG**: Interpretação de ECG com IA.
-
----
-
-## 📝 Publicações e Artigos
-
-- 📄 **Inteligência Artificial na Saúde: Avanços, Desafios e Aplicações Futuras (2025)**
-- 📄 **ToolNurse: Plataforma Digital para Apoio à Consulta Pediátrica (2024)**
-
----
-
-## 🕰️ Linha do Tempo da Jornada
-
-| Ano | Conquista |
-|:----|:----------|
-| **Janeiro de 2022** | Curso Fullstack na Kenzie Academy. |
-| **Julho de 2023** | Ingresso em Ciência da Computação na UFN. |
-| **Agosto de 2023** | Bolsa de Iniciação Tecnológica em saúde materno-infantil. |
-| **Maio de 2024** | Fundação da Biomove. |
-| **Julho de 2024** | Ingresso em Engenharia Biomédica na UFN. |
-| **Abril de 2025** | Incubação da Biomove no Hub Clareira. |
-| **Agosto de 2025** | Aceleração da Oryum tech no 8º ciclo do startup in lab no Fecomercio RS |
-| **Setembro de 2025** | Premiação de ideia mais inovadora/ideia destaque no Ideathon Trinacional cidades inteligentes, Inovaction |
-
----
-
-## 🌟 Missão
-
-> **Construir tecnologias que ampliem o potencial humano, promovendo inclusão, acessibilidade e impacto social duradouro.**
-
-> 🌟 *"Tecnologia com Propósito. Inovação com Empatia."*
-
----
-
-<div align="center">
-
-### 📊 Estatísticas GitHub
-
-![Kalleby Evangelho GitHub Stats](https://github-readme-stats.vercel.app/api?username=KallebyX&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KallebyX&layout=compact&theme=tokyonight)
-
-### 👁️‍🗨️ Visualizações de Perfil
-
-<img src="https://komarev.com/ghpvc/?username=KallebyX&label=Visualiza%C3%A7%C3%B5es%20do%20Perfil&color=00FFFF&style=flat-square" alt="Profile Views"/>
-
-</div>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FFFF&height=100&section=footer"/>
-</p>
+[LinkedIn](https://www.linkedin.com/in/kalleby-evangelho/) ·
+[ORCID](https://orcid.org/0009-0005-9156-0701) ·
+kalleby@oryumtech.com.br
