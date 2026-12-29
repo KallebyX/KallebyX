@@ -15,6 +15,10 @@ contributing to the open-source projects my products depend on, pt-BR first.
 
 ## Open source — in progress
 
+Merged:
+
+- [WFDB (MIT-LCP)](https://github.com/MIT-LCP/wfdb-python/pull/1115) — merged December 2026.
+
 Open pull requests currently under review (not merged yet):
 
 - [ESLint](https://github.com/eslint/eslint/pull/21784) ·
@@ -24,7 +28,6 @@ Open pull requests currently under review (not merged yet):
   [roadmap.sh](https://github.com/nilbuild/developer-roadmap/pull/10787) ·
   [CopilotKit](https://github.com/CopilotKit/CopilotKit/pull/8998) ·
   [996.ICU](https://github.com/996icu/996.ICU/pull/26176)
-- [WFDB (MIT-LCP)](https://github.com/MIT-LCP/wfdb-python/pull/1115) — approved by a maintainer, awaiting merge (not merged yet).
 - Proposal: [pt-BR locale + Brazilian prescription example (FHIR BR Core) for Medplum](https://github.com/medplum/medplum/issues/12030) —
   FHIR BR Core, RNDS, ICP-Brasil and SNCR, as documentation/example, not a compliance claim.
 - [Cboard](https://github.com/cboard-org/cboard) pt-BR localization on Crowdin:
