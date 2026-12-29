@@ -15,6 +15,7 @@ I build health technology in Brazil, and I am opening that work up — pt-BR fir
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kalleby_Evangelho-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kalleby-evangelho/)
 [![Instagram](https://img.shields.io/badge/Instagram-%40kallebyevangelho-2563eb?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/kallebyevangelho/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--9156--0701-1e40af?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-9156-0701)
+<img src="https://komarev.com/ghpvc/?username=KallebyX&label=Profile%20views&color=2563eb&style=flat-square" alt="Profile views">
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-1d4ed8?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-1e3a8a?style=for-the-badge&logo=python&logoColor=white)
@@ -46,6 +47,19 @@ Fundador e CEO da Oryum Tech, estudante de Engenharia Biomédica na UFN. Constru
 digital, gestão para PMEs e tecnologia assistiva, e estou abrindo esse trabalho:
 acessibilidade, FHIR brasileiro e tradução pt-BR para democratizar o acesso de
 brasileiros a projetos globais.
+
+### GitHub activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=KallebyX&show_icons=true&include_all_commits=true&title_color=1d4ed8&icon_color=0284c7&text_color=334155&bg_color=f5f9ff&border_color=bfdbfe" alt="Kalleby Evangelho GitHub stats">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KallebyX&layout=compact&title_color=1d4ed8&text_color=334155&bg_color=f5f9ff&border_color=bfdbfe" alt="Top languages">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=KallebyX&background=f5f9ff&border=bfdbfe&ring=2563eb&fire=0284c7&currStreakLabel=1d4ed8&sideLabels=334155&currStreakNum=10283f&sideNums=10283f&dates=64748b" alt="GitHub streak">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KallebyX&bg_color=f5f9ff&color=1d4ed8&line=2563eb&point=0284c7&area=true&area_color=bfdbfe&hide_border=true" alt="Contribution activity graph" width="100%">
+
+</div>
 
 <div align="center">
 

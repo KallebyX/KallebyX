@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Kalleby Evangelho Mota — Founder and CEO of Oryum Tech, digital health, assistive tech and EMG">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-label="Kalleby Evangelho Mota — Founder and CEO of Oryum Tech, digital health, assistive tech and EMG">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#f5f9ff"/>
@@ -21,14 +21,14 @@
       @keyframes pulse { from { opacity: .55; } to { opacity: 1; } }
     </style>
   </defs>
-  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
-  <rect class="glow" width="1200" height="340" rx="28" fill="url(#glow)"/>
-  <polyline class="wave" points="0,268 150,268 205,268 232,214 262,306 292,238 318,268 520,268 575,268 602,196 636,322 668,232 694,268 920,268 972,268 998,222 1026,302 1052,244 1076,268 1200,268"
-            fill="none" stroke="url(#wave)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
-  <text x="72" y="96" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="4" fill="#0284c7">ORYUM TECH · SANTA MARIA, RS · BRAZIL</text>
-  <text x="70" y="168" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#10283f">Kalleby Evangelho Mota</text>
-  <text x="72" y="222" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" fill="#3c5a72">Digital health · Assistive technology · EMG</text>
+  <rect width="1200" height="370" rx="28" fill="url(#bg)"/>
+  <rect class="glow" width="1200" height="370" rx="28" fill="url(#glow)"/>
+  <polyline class="wave" points="0,296 150,296 205,296 232,252 262,334 292,268 318,296 520,296 575,296 602,240 636,348 668,262 694,296 920,296 972,296 998,256 1026,332 1052,272 1076,296 1200,296"
+            fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  <text x="72" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="3" fill="#0284c7">ORYUM TECH · SANTA MARIA, RS · BRAZIL</text>
+  <text x="70" y="166" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="70" font-weight="700" letter-spacing="-1.5" fill="#10283f">Kalleby Evangelho Mota</text>
+  <text x="72" y="216" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="500" fill="#3c5a72">Digital health · Assistive technology · EMG</text>
   <circle r="6" fill="#2563eb">
-    <animateMotion dur="7s" repeatCount="indefinite" path="M0,268 L205,268 L232,214 L262,306 L292,238 L318,268 L575,268 L602,196 L636,322 L668,232 L694,268 L972,268 L998,222 L1026,302 L1052,244 L1076,268 L1200,268"/>
+    <animateMotion dur="7s" repeatCount="indefinite" path="M0,296 L205,296 L232,252 L262,334 L292,268 L318,296 L575,296 L602,240 L636,348 L668,262 L694,296 L972,296 L998,256 L1026,332 L1052,272 L1076,296 L1200,296"/>
   </circle>
 </svg>
