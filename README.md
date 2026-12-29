@@ -20,13 +20,11 @@ I build health technology in Brazil, and I am opening that work up — pt-BR fir
 
 ### Open source
 
-✅ **Merged** — [WFDB, MIT-LCP / PhysioNet](https://github.com/MIT-LCP/wfdb-python/pull/1115): explaining why `signal_delay` returns NaN, window by window.
+Contributor to **[MIT-LCP/wfdb-python](https://github.com/MIT-LCP/wfdb-python)** (PhysioNet) —
+code explaining why `signal_delay` returns NaN, window by window.
 
-🔍 **In review** — [ESLint](https://github.com/eslint/eslint/pull/21784) · [Supabase](https://github.com/supabase/supabase/pull/56077) · [axe-core pt_BR](https://github.com/dequelabs/axe-core/pull/5661) · [React docs pt-BR](https://github.com/reactjs/pt-br.react.dev/pull/1312) · [roadmap.sh](https://github.com/nilbuild/developer-roadmap/pull/10787) · [CopilotKit](https://github.com/CopilotKit/CopilotKit/pull/8998) · [996.ICU](https://github.com/996icu/996.ICU/pull/26176)
-
-💡 **Proposed** — [Brazilian prescription example, FHIR BR Core, for Medplum](https://github.com/medplum/medplum/issues/12030) · [Cboard](https://github.com/cboard-org/cboard) pt-BR localization, 207 corrections pending review.
-
-> Translation for the democratization of access for Brazilians.
+My focus: Brazilian digital health (FHIR BR), accessibility and pt-BR localization —
+translation for the democratization of access for Brazilians.
 
 ### Em português
 
