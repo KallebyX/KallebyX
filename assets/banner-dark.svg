@@ -2,32 +2,32 @@
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1c2c"/>
-      <stop offset="0.55" stop-color="#0a2530"/>
-      <stop offset="1" stop-color="#0d2b26"/>
+      <stop offset="0.55" stop-color="#0a1f3d"/>
+      <stop offset="1" stop-color="#0b2447"/>
     </linearGradient>
     <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2ee6a8"/>
-      <stop offset="0.6" stop-color="#38c6e8"/>
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.6" stop-color="#60a5fa"/>
       <stop offset="1" stop-color="#8fd0ff"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.82" cy="0.18" r="0.55">
-      <stop offset="0" stop-color="#2ee6a8" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#2ee6a8" stop-opacity="0"/>
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
   <rect width="1200" height="340" rx="28" fill="url(#glow)"/>
   <polyline points="0,268 150,268 205,268 232,214 262,306 292,238 318,268 520,268 575,268 602,196 636,322 668,232 694,268 920,268 972,268 998,222 1026,302 1052,244 1076,268 1200,268"
             fill="none" stroke="url(#wave)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
-  <text x="72" y="96" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="4" fill="#38c6e8">ORYUM TECH · SANTA MARIA, RS · BRAZIL</text>
+  <text x="72" y="96" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="4" fill="#60a5fa">ORYUM TECH · SANTA MARIA, RS · BRAZIL</text>
   <text x="70" y="168" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1.5" fill="#f2f8fb">Kalleby Evangelho Mota</text>
   <text x="72" y="214" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" fill="#b9d2de">Digital health · Assistive technology · EMG</text>
   <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600">
-    <rect x="72" y="240" width="196" height="40" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#2c5a52"/>
-    <text x="170" y="266" text-anchor="middle" fill="#7fe3c3">Founder &amp; CEO</text>
-    <rect x="284" y="240" width="252" height="40" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#2c5a52"/>
-    <text x="410" y="266" text-anchor="middle" fill="#7fe3c3">Biomedical Engineering · UFN</text>
-    <rect x="552" y="240" width="176" height="40" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#2c5a52"/>
-    <text x="640" y="266" text-anchor="middle" fill="#7fe3c3">Open source</text>
+    <rect x="72" y="240" width="196" height="40" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#1e40af"/>
+    <text x="170" y="266" text-anchor="middle" fill="#93c5fd">Founder &amp; CEO</text>
+    <rect x="284" y="240" width="252" height="40" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#1e40af"/>
+    <text x="410" y="266" text-anchor="middle" fill="#93c5fd">Biomedical Engineering · UFN</text>
+    <rect x="552" y="240" width="176" height="40" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#1e40af"/>
+    <text x="640" y="266" text-anchor="middle" fill="#93c5fd">Open source</text>
   </g>
 </svg>
