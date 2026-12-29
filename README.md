@@ -6,9 +6,23 @@
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=24&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=640&height=44&lines=Founder+%26+CEO+%40+Oryum+Tech;Biomedical+Innovator;Digital+Health+%C2%B7+Assistive+Tech+%C2%B7+EMG;Tecnologia+com+Prop%C3%B3sito" alt="Founder and CEO at Oryum Tech · Biomedical Innovator · Digital Health, Assistive Tech and EMG">
+
 I build health technology in Brazil, and I am opening that work up — pt-BR first.
 
-[Oryum Tech](https://www.oryumtech.com.br) · [AtendeBem](https://atendebem.io) · [LinkedIn](https://www.linkedin.com/in/kalleby-evangelho/) · [ORCID](https://orcid.org/0009-0005-9156-0701)
+[![Oryum Tech](https://img.shields.io/badge/Oryum_Tech-oryumtech.com.br-1d4ed8?style=flat-square&logo=google-chrome&logoColor=white)](https://www.oryumtech.com.br)
+[![AtendeBem](https://img.shields.io/badge/AtendeBem-atendebem.io-0284c7?style=flat-square&logo=google-chrome&logoColor=white)](https://atendebem.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kalleby_Evangelho-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kalleby-evangelho/)
+[![Instagram](https://img.shields.io/badge/Instagram-%40kallebyevangelho-2563eb?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/kallebyevangelho/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--9156--0701-1e40af?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-9156-0701)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-1d4ed8?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1e3a8a?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-0f2a4a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-0f2a4a?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-14532d?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e40af?style=for-the-badge&logo=postgresql&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-0284c7?style=for-the-badge&logo=arduino&logoColor=white)
 
 </div>
 
@@ -36,5 +50,7 @@ brasileiros a projetos globais.
 <div align="center">
 
 kalleby@oryumtech.com.br · Santa Maria, RS, Brazil
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=90&section=footer" alt="" width="100%">
 
 </div>
