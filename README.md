@@ -8,7 +8,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=24&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=640&height=44&lines=Founder+%26+CEO+%40+Oryum+Tech;Biomedical+Innovator;Digital+Health+%C2%B7+Assistive+Tech+%C2%B7+EMG;Tecnologia+com+Prop%C3%B3sito" alt="Founder and CEO at Oryum Tech · Biomedical Innovator · Digital Health, Assistive Tech and EMG">
 
-I build health technology in Brazil, and I am opening that work up — pt-BR first.
+**Human autonomy, built in public.**
+Health, accessibility, imaging, public health and the software infrastructure Brazil runs on.
 
 [![Oryum Tech](https://img.shields.io/badge/Oryum_Tech-oryumtech.com.br-1d4ed8?style=flat-square&logo=google-chrome&logoColor=white)](https://www.oryumtech.com.br)
 [![AtendeBem](https://img.shields.io/badge/AtendeBem-atendebem.io-0284c7?style=flat-square&logo=google-chrome&logoColor=white)](https://atendebem.io)
@@ -27,26 +28,24 @@ I build health technology in Brazil, and I am opening that work up — pt-BR fir
 
 </div>
 
-### Building
+### Proof, not promises
 
-**[AtendeBem](https://atendebem.io)** — digital health for Brazilian clinics, plus **Meu Prontuário**, a patient-owned health record.
-**Vortex** — management and ERP for Brazilian small businesses.
-**BioMove** — assistive technology; my research is EMG and myoelectric prosthetic control.
+- 🫀 **[MIT-LCP/wfdb-python #1115](https://github.com/MIT-LCP/wfdb-python/pull/1115)** — merged. `signal_delay` now says *why* a window returns NaN, window by window (PhysioNet signal processing).
+- 🧩 **[eslint/eslint #21784](https://github.com/eslint/eslint/pull/21784)** — merged. Standardized the `no-bitwise` rule documentation.
+- 💊 **[receita-br-core](https://github.com/KallebyX/receita-br-core)** — my flagship: offline builder + validator for Brazilian prescriptions as HL7 FHIR R4 resources, published on npm. Complementary TypeScript/FHIR work, pt-BR first.
+- 🌎 **pt-BR localization** across global projects — translation for the democratization of access for Brazilians.
 
-### Open source
+### Building at [Oryum Tech](https://www.oryumtech.com.br)
 
-Contributor to **[MIT-LCP/wfdb-python](https://github.com/MIT-LCP/wfdb-python)** (PhysioNet) —
-code explaining why `signal_delay` returns NaN, window by window.
+- **[AtendeBem](https://atendebem.io)** — digital health for Brazilian clinics, plus **Meu Prontuário**, a patient-owned health record.
+- **Vortex** — management and ERP for Brazilian small businesses: fiscal, point of sale and operations in one place.
+- **BioMove** — assistive technology. My research thread: EMG and myoelectric prosthetic control, toward human autonomy.
 
-My focus: Brazilian digital health (FHIR BR), accessibility and pt-BR localization —
-translation for the democratization of access for Brazilians.
+Founder & CEO of Oryum Tech · Biomedical Engineering student at UFN · Santa Maria, RS, Brazil.
 
 ### Em português
 
-Fundador e CEO da Oryum Tech, estudante de Engenharia Biomédica na UFN. Construo saúde
-digital, gestão para PMEs e tecnologia assistiva, e estou abrindo esse trabalho:
-acessibilidade, FHIR brasileiro e tradução pt-BR para democratizar o acesso de
-brasileiros a projetos globais.
+Fundador e CEO da Oryum Tech, estudante de Engenharia Biomédica na UFN. Sou transversal por natureza: saúde digital, tecnologia assistiva, imagem, saúde pública, acessibilidade — e a infraestrutura fiscal e de gestão que o Brasil usa todos os dias. Construo em público, com prova: código mergeado, produto no ar e tradução pt-BR para democratizar o acesso de brasileiros a projetos globais.
 
 ### GitHub activity
 
